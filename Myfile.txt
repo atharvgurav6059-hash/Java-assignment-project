@@ -1,0 +1,4 @@
+Java is a popular programming language.
+Java is used to build web, desktop and mobile applications.
+Learning Java helps in understanding object oriented programming.
+Object oriented programming makes Java code reusable.
